@@ -1,0 +1,465 @@
+/* ==========================
+   GOOGLE FONT RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:#f8f4ec;
+
+    color:#3f342d;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+      PAPER TEXTURE
+========================== */
+
+.noise{
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(rgba(0,0,0,.03) 1px, transparent 1px);
+
+    background-size:7px 7px;
+
+    opacity:.35;
+
+    pointer-events:none;
+
+}
+
+/* ==========================
+      HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.small-title{
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    font-size:13px;
+
+    color:#9b8065;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:84px;
+
+    color:#412d26;
+
+    margin-bottom:20px;
+
+}
+
+.subtitle{
+
+    max-width:650px;
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    color:#6c5a50;
+
+}
+
+.begin{
+
+    margin-top:70px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#6d4b3f;
+
+    padding:18px 42px;
+
+    border-radius:50px;
+
+    transition:.35s;
+
+}
+
+.begin:hover{
+
+    background:#8a6253;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================
+      CHAPTER
+========================== */
+
+.chapter{
+
+    width:min(92%,900px);
+
+    margin:100px auto;
+
+    background:#fffdf9;
+
+    border-radius:22px;
+
+    padding:70px;
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.08);
+
+}
+
+.chapter-no{
+
+    text-align:center;
+
+    letter-spacing:4px;
+
+    color:#a07b59;
+
+    text-transform:uppercase;
+
+}
+
+.date{
+
+    margin-top:18px;
+
+    text-align:center;
+
+    color:#8f7b6f;
+
+    letter-spacing:4px;
+
+}
+
+.chapter h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    text-align:center;
+
+    font-size:70px;
+
+    margin-top:35px;
+
+    color:#3f2f29;
+
+}
+
+.chapter h2 span{
+
+    display:block;
+
+    font-family:'Caveat',cursive;
+
+    font-size:60px;
+
+    color:#8b5e3c;
+
+}
+
+/* ==========================
+      DIVIDER
+========================== */
+
+.gold-line{
+
+    width:120px;
+
+    height:2px;
+
+    background:#c7a66d;
+
+    margin:40px auto;
+
+}
+
+/* ==========================
+      INTRO
+========================== */
+
+.intro{
+
+    text-align:center;
+
+    font-size:26px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:#5b4638;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+      STORY
+========================== */
+
+.story{
+
+    margin-top:50px;
+
+}
+
+.story p{
+
+    text-align:center;
+
+    font-size:19px;
+
+    line-height:2;
+
+    max-width:650px;
+
+    margin:0 auto 28px;
+
+}
+
+/* ==========================
+      IMAGE
+========================== */
+
+.memory-video{
+
+    margin-top:70px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.18);
+
+}
+
+.memory-video img{
+
+    width:100%;
+
+    display:block;
+
+    transition:.6s;
+
+}
+
+.memory-video:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.25);
+
+    transition:.4s;
+
+}
+
+.overlay:hover{
+
+    background:rgba(0,0,0,.4);
+
+}
+
+.play{
+
+    width:95px;
+
+    height:95px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    color:white;
+
+    border:2px solid rgba(255,255,255,.8);
+
+}
+
+/* ==========================
+      QUOTE
+========================== */
+
+.quote{
+
+    margin-top:65px;
+
+    text-align:center;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:36px;
+
+    line-height:1.7;
+
+    color:#5d4037;
+
+    padding:20px;
+
+}
+
+/* ==========================
+      VIDEO
+========================== */
+
+#videoModal{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:black;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+#videoModal video{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+}
+
+/* ==========================
+      MOBILE
+========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:56px;
+
+}
+
+.chapter{
+
+padding:40px 24px;
+
+}
+
+.chapter h2{
+
+font-size:46px;
+
+}
+
+.chapter h2 span{
+
+font-size:42px;
+
+}
+
+.intro{
+
+font-size:22px;
+
+}
+
+.story p{
+
+font-size:17px;
+
+}
+
+.quote{
+
+font-size:26px;
+
+}
+
+.play{
+
+width:70px;
+
+height:70px;
+
+font-size:24px;
+
+}
+
+}
